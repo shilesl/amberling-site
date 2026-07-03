@@ -44,7 +44,7 @@
   .icon-halo::after{content:"";position:absolute;inset:0;
     background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);
     transform:translateX(-130%);animation:shimmer 3.6s ease-in-out 1s infinite}
-  .icon-halo svg{position:absolute;inset:0;width:100%;height:100%}
+  .icon-halo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
   @keyframes pop{from{opacity:0;transform:scale(.6) rotate(-8deg)}to{opacity:1;transform:none}}
   @keyframes shimmer{0%{transform:translateX(-130%)}55%,100%{transform:translateX(130%)}}
   .wordmark{font-family:var(--serif);font-size:60px;font-weight:600;letter-spacing:.04em;line-height:1.15;animation:rise 1s .2s both}
@@ -93,7 +93,7 @@
 <div class="wrap">
   <header>
     <div class="hero-glow"></div>
-    <div class="icon-halo"><svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M71 27 A34 34 0 1 0 63 79"/></g><circle cx="71" cy="27" r="5.5" fill="#fff"/></svg></div>
+    <div class="icon-halo"><img src="./icon.png" alt="Amberling · 光阴 app icon"></div>
     <h1 class="wordmark">Amberling<span class="cn"> · 光阴</span></h1>
     <div class="subtitle">私密电子成长册 · Private Family Memories</div>
     <div class="tag">陪你，一天天长大。</div>
