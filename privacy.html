@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>光阴 · Amberling — 隐私政策 Privacy Policy</title>
-<meta name="description" content="光阴 · Amberling 隐私政策：完全离线、不收集数据、照片只存你自己的 iCloud、人脸检测在设备本机完成且不出设备。">
+<meta name="description" content="光阴 Amberling 隐私政策，了解设备端照片分类、缓存、位置、iCloud 家庭共享与数据删除。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
@@ -99,104 +99,72 @@
     <div class="tag">陪你，一天天长大。</div>
     <div class="byline">A LUMIC FAMILY APP</div>
     <div class="eyebrow">隐私政策 · Privacy Policy</div>
-    <div class="updated">最后更新 Last updated: 2026-07-02</div>
+    <div class="updated">最后更新 Last updated: 2026-12-27</div>
   </header>
 
-  <!-- ===== 中文 ===== -->
-  <section>
-    <h2>总则</h2>
-    <p>光阴（Amberling，下称"本 App"）是一款完全私密的电子成长册。我们的原则很简单：<strong>你的照片、视频和记录只存在你自己的设备与你自己的 iCloud 私有库里；我们没有任何服务器，也无从看到、收集、上传或出售你的任何数据。</strong></p>
-  </section>
+<nav style="text-align:center;margin:16px 0 24px"><a href="#en">English</a> · <a href="./privacy-2026-07-02.html">历史版本 / Previous policy (2026-07-02)</a></nav>
+<section>
+<h2>适用范围</h2>
+<p>光阴供家长和照护者记录家庭生活。无需注册光阴账号。我们没有用于接收家庭记录的自有服务器，不投放广告，也不使用第三方广告或行为追踪服务。</p>
+</section>
+<section>
+<h2>家庭记录与 iCloud</h2>
+<p>你可以填写孩子的昵称、生日、身高、体重、头围和里程碑，添加文字、照片、拍摄日期和地点。记录保存在设备上的资料库中。使用 iCloud 时，Apple 可通过 CloudKit 同步家庭资料。受邀加入共享家庭的成员可按权限查看或编辑共享内容，其中可能包含孩子的照片和地点。请只邀请信任的人，上传前确认有权使用相关内容。</p>
+<p>选择「仅存本机」保存的副本保存在这台 iPhone 的独立目录，不参与家庭共享、iCloud 同步或备份。可以在「家庭与设置」的「本机记录」中查看和删除。删除 App 会丢失这些副本。</p>
+</section>
+<section>
+<h2>照片权限与地点</h2>
+<p>可使用系统选择器选取照片，也可以只写文字。浏览相册和智能整理会请求照片访问权限。你可以仅授权部分照片，并随时在 iPhone 设置中更改权限。Apple 照片服务可能从 iCloud 读取预览或原图。选片、足迹和旅行功能会使用已有的照片时间与位置。查询地名时，系统可能将坐标发送给 Apple 的地理编码服务。</p>
+</section>
+<section>
+<h2>照片分类、人脸与本机缓存</h2>
+<p>智能整理使用设备上的 Vision 和 Core ML 判断照片中是否可能有人或孩子，并折叠相似照片。检测结果可能有误。我们不识别个人身份，不把人脸与孩子档案比对，也不建立人脸模板。人脸框、相似度特征和模型分数仅在内存中用于分析。光阴不会把照片发送给外部 AI 服务。</p>
+<p>1.1 及更早版本仅在本次整理期间使用分类结果。</p>
+<p>从 1.2.0 开始，为减少重复计算，光阴会在受保护的本机缓存文件中保存粗略分类（其他、有人、可能有孩子）、由相册标识、修改时间及预览内容生成的散列键、时间和版本。缓存不包含图片、明文相册标识、坐标、人脸框或生物特征模板。分类缓存不进入家庭资料库，不随家庭共享，也不通过 iCloud 同步。</p>
+<p>每条分类最多复用 30 天，过期后不再使用，后续写入时清理。缓存文件写入时最多保留 4096 条。只有当前授权范围内的照片能匹配缓存。再次打开相册发现访问被完全拒绝或系统禁止时，光阴会尝试清除缓存。系统也可能回收缓存。移除单张照片的访问权限不会立即抹掉对应缓存，也不会删除已选择保存的记录。</p>
+</section>
+<section>
+<h2>导出、分享与删除</h2>
+<p>你可在 App 中修改或删除记录，管理家庭共享和邀请。家庭资料导出的 JSON 副本不含照片，可从成长册另行导出图片或 PDF。分享或导出后，接收者可能保留副本。撤回权限或删除原记录不会收回这些副本。</p>
+<p>删除 App 会移除本机 App 数据和缓存，无法据此清除 iCloud 中的记录。请在 App 内管理同步记录，并在系统设置中管理 iCloud 数据。需要帮助、更正或删除数据时，请通过<a href="https://shilesl.github.io/amberling-site/support.html">支持页面</a>联系开发者。请勿随反馈附上儿童照片或家庭资料。</p>
 
-  <section>
-    <h2>我们收集什么</h2>
-    <p><strong>不收集。</strong>本 App 没有账号、无需登录、无任何服务器后端，不含第三方 SDK、不做分析追踪、不投放广告。你在 App 内的一切内容都保存在本机；若你开启 iCloud，则同步到你个人的 iCloud 私有数据库（仅你本人可访问，Apple 的标准端到端机制，我们同样看不到）。</p>
-  </section>
-
-  <section>
-    <h2>照片与相册</h2>
-    <ul>
-      <li>手动挑选照片时，使用系统相册选择器（PHPicker），此过程<strong>不需要、也不申请相册读取权限</strong>。</li>
-      <li>使用"智能导入"或自建图片浏览器时，App 会在你主动进入该功能时申请相册访问权限，用于在<strong>本机</strong>扫描并按时间/地点整理你选择导入的照片。</li>
-      <li>所有整理、去重、分类均在你的设备上完成，照片不会上传到任何服务器。</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>人脸数据（Face Data）</h2>
-    <p>当你使用"智能导入"时，本 App 会用 Apple 的 Vision 框架在<strong>设备本机</strong>检测照片中"是否存在人脸及人脸框位置"，用于提供"只看有人 / 只看有娃"的筛选，帮助你更快挑出合适的照片。</p>
-    <ul>
-      <li><strong>不生成、不保存</strong>任何人脸模板、面纹或生物特征标识；</li>
-      <li>检测结果仅在本次导入过程中<strong>临时驻留内存</strong>，会话结束即释放，<strong>不写入磁盘、不写入 iCloud、不上传任何服务器</strong>；</li>
-      <li><strong>不与任何第三方共享</strong>，人脸相关信息<strong>不出设备</strong>；</li>
-      <li>不用于身份识别，不比对任何人脸数据库。</li>
-    </ul>
-    <p class="muted">一句话：找娃全程在你手机上完成，人脸不出设备、不上传、不留存。</p>
-  </section>
-
-  <section>
-    <h2>数据留存与删除</h2>
-    <p>你的记录保存在本机（及你自己的 iCloud）。你可随时在 App 内删除任意记录，或直接卸载 App；卸载后本机数据即删除，iCloud 中的数据可在系统设置中管理。App 内也提供"导出全部数据"带走。</p>
-  </section>
-
-  <section>
-    <h2>儿童隐私</h2>
-    <p>本 App 供家长记录孩子的成长，所有数据仅存于家长本人的设备与 iCloud，不上传、不收集、不与任何人共享，因此不存在向第三方披露儿童信息的情形。</p>
-  </section>
-
-  <section>
-    <h2>联系我们</h2>
+</section>
+<section>
+<h2>联系我们</h2>
     <p>如对本隐私政策有任何疑问，可邮件 <a href="mailto:shilekevin@gmail.com">shilekevin@gmail.com</a>，或查看 <a href="./support.html">支持页</a>。</p>
   </section>
-
-  <!-- ===== English ===== -->
-  <div class="lang-divider">EN</div>
-  <section>
-    <h2>Overview</h2>
-    <p>Amberling ("the App") is a completely private digital growth journal. Our principle is simple: <strong>your photos, videos and entries live only on your own device and in your own private iCloud. We operate no servers and have no way to see, collect, upload or sell any of your data.</strong></p>
-  </section>
-
-  <section>
-    <h2>What We Collect</h2>
-    <p><strong>Nothing.</strong> The App has no accounts, no login, and no server backend. It contains no third-party SDKs, no analytics/tracking, and no ads. Everything you create stays on your device; if you enable iCloud, it syncs to your personal private iCloud database (accessible only to you — we cannot see it).</p>
-  </section>
-
-  <section>
-    <h2>Photos &amp; Library</h2>
-    <ul>
-      <li>Manual photo selection uses the system picker (PHPicker) and <strong>does not require or request photo library permission</strong>.</li>
-      <li>"Smart Import" and the in-app photo browser request library access only when you actively enter that feature, to scan and organize the photos you choose to import — entirely <strong>on device</strong>.</li>
-      <li>All organizing, de-duplication and grouping happen on your device; photos are never uploaded to any server.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Face Data</h2>
-    <p>During Smart Import, the App uses Apple's Vision framework <strong>on device</strong> to detect whether faces are present in your photos (and their bounding rectangles), solely to offer a "show only photos with people / with your child" filter.</p>
-    <ul>
-      <li>No face templates, faceprints or biometric identifiers are <strong>created or stored</strong>.</li>
-      <li>Detection results exist only <strong>transiently in memory</strong> during the import session and are discarded afterward — <strong>never written to disk, iCloud, or any server</strong>.</li>
-      <li><strong>Never shared with any third party</strong>; face-related information <strong>never leaves the device</strong>.</li>
-      <li>Not used for identification and not matched against any face database.</li>
-    </ul>
-    <p class="muted">In short: finding your child runs entirely on your phone; face data never leaves the device, is never uploaded, and is not retained.</p>
-  </section>
-
-  <section>
-    <h2>Retention &amp; Deletion</h2>
-    <p>Your entries are stored on your device (and your own iCloud). You can delete any entry in the App at any time, or simply uninstall the App; local data is removed on uninstall, and iCloud data can be managed in system Settings. The App also lets you export all your data.</p>
-  </section>
-
-  <section>
-    <h2>Children's Privacy</h2>
-    <p>The App is for parents to record their child's growth. All data stays only on the parent's own device and iCloud, is never uploaded, collected, or shared, so no child information is ever disclosed to third parties.</p>
-  </section>
-
-  <section>
-    <h2>Contact</h2>
+<div class="lang-divider" id="en">EN</div>
+<div lang="en">
+<section>
+<h2>Scope</h2>
+<p>Amberling is a journal for parents and caregivers. No Amberling account is required. We do not run a server to receive family records, show ads or use third-party advertising or behavioral tracking services.</p>
+</section>
+<section>
+<h2>Family records and iCloud</h2>
+<p>You can enter a child's nickname, birthday, measurements and milestones, along with notes, photos, dates and places. Records are kept on your device. With iCloud, Apple can sync family data through CloudKit. Invited members may view or edit shared records, including photos and locations, depending on their permissions. Invite only people you trust and make sure you have permission to include the content.</p>
+<p>Copies saved with “仅存本机” are stored separately on this iPhone and excluded from family sharing, iCloud sync and backup. You can view and delete them in the local records section of Family Settings. Deleting the app removes those copies.</p>
+</section>
+<section>
+<h2>Photos and places</h2>
+<p>You can select photos using the system picker or write a note without selecting photos. Library browsing and Smart Import request Photos permission. You can limit access to selected photos or change access in Settings. Apple Photos may fetch thumbnails or originals from iCloud. Browsing, footprints and trip views use existing photo dates and locations. Apple's geocoding service may receive coordinates to resolve place names.</p>
+</section>
+<section>
+<h2>Classification, face data and local caching</h2>
+<p>Vision and Core ML on your device help suggest photos that may include people or children and group similar photos. Suggestions can be wrong. We do not identify individuals, match faces to child profiles or create biometric templates. Face rectangles, similarity features and model scores are used in memory only. Amberling does not send images to external AI services.</p>
+<p>Version 1.1 and earlier use scene labels only during the import session.</p>
+<p>Starting in 1.2.0, a protected local cache stores coarse labels (other, people or possible child), a digest derived from the asset identifier, modification date and preview, a timestamp and version. The cache contains no pictures, plain asset IDs, coordinates, face rectangles or biometric templates. It stays outside the family database and is never shared with family members or synced through iCloud.</p>
+<p>Labels may be reused for up to 30 days. Expired entries are ignored and pruned on subsequent writes. The file holds at most 4,096 entries when written. Only accessible photos are matched. The app attempts to clear the cache when a new library load finds access denied or restricted. The system may also purge it. Revoking access to an individual photo does not immediately erase its cache entry or delete records you previously saved.</p>
+</section>
+<section>
+<h2>Sharing, export and deletion</h2>
+<p>You can edit or delete records and manage invitations and sharing in the app. The family JSON export excludes photos. Images and PDFs can be exported separately from Album. Recipients may retain copies even if you revoke access or delete an entry.</p>
+<p>Deleting the app removes its local data and cache but does not necessarily delete records in iCloud. Manage synced records in the app and iCloud data in Settings. For help, corrections or deletion requests, <a href="https://shilesl.github.io/amberling-site/support.html">contact the developer</a>. Please leave children's photos and family information out of support requests.</p>
+</section>
+<section>
+<h2>Contact</h2>
     <p>For any questions about this Privacy Policy, email <a href="mailto:shilekevin@gmail.com">shilekevin@gmail.com</a> or see the <a href="./support.html">Support page</a>.</p>
   </section>
-
+</div>
   <footer>© 2026 Amberling · 光阴</footer>
 </div>
 </body>
